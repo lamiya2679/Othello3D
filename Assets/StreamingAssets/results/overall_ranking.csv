@@ -1,0 +1,5 @@
+heuristic,name,games,wins,losses,draws,win_rate_%,win_loss_ratio,avg_disc_margin,avg_move_ms,avg_nodes_per_game
+H4,Adaptive Hybrid,300,292,7,1,97.3,41.71,38.08,57.34,17420
+H3,Corner Control & Safety,300,160,137,3,53.3,1.17,-2.62,15.08,7202
+H2,Mobility,300,96,202,2,32.0,0.48,-11.39,36.39,18144
+H1,Piece Count,300,48,250,2,16.0,0.19,-24.07,12.59,12222

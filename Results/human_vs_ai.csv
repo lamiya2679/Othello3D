@@ -1,0 +1,2 @@
+timestamp,player,ai_heuristic,depth,human_color,human_discs,ai_discs,result,total_moves,undos,ai_avg_move_ms,moves
+2026-12-14T01:46:15,Player,H4,4,Black,11,53,AI win,61,0,1.1,e6 f4 f3 d6 f5 e3 c4 c5 d2 f7 b6 c3 c7 b5 a5 c6 b2 c2 b3 d3 f6 b4 a4 a1 b1 a2 a3 a6 f8 a7 b7 a8 b8 d8 d7 c8 pass e7 e8 g8 g7 h8 h7 g6 g5 h4 h6 h5 g4 e1 d1 h3 f1 c1 e2 g1 g3 f2 g2 h1 h2

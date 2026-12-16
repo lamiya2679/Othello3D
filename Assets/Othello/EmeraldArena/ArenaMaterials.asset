@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37ddd91d537c59a498cf522b1b0489f7, type: 3}
+  m_Name: ArenaMaterials
+  m_EditorClassIdentifier: Assembly-CSharp::OthelloArena.ArenaMaterials
+  lit: {fileID: 2100000, guid: 3e2c8869f2fa8694195ec703b01bf7e0, type: 2}
+  litEmissive: {fileID: 2100000, guid: d5fe9bd231f097c43971f04dae623b72, type: 2}
+  litTransparent: {fileID: 2100000, guid: a735fbc3646e04649b0b3dcc0357718c, type: 2}
+  unlit: {fileID: 2100000, guid: ceda1cd7e6fb6544e95c578e3b71d41f, type: 2}
+  unlitTransparent: {fileID: 2100000, guid: 925897ca96111fa4cb7aafc3da5e1984, type: 2}
+  unlitAdditive: {fileID: 2100000, guid: 93eb6ac4834c21640bed5e8a9a28f829, type: 2}
+  particles: {fileID: 2100000, guid: e515218ffd1f5b84c8a073bba5020d8f, type: 2}

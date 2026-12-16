@@ -1,0 +1,5 @@
+heuristic,name,games,wins,losses,draws,win_rate_%,win_loss_ratio,avg_disc_margin,avg_move_ms,avg_nodes_per_game
+H4,Positional Weights,300,224,69,7,74.7,3.25,10.36,14.68,25697
+H3,Corner Control,300,198,97,5,66.0,2.04,8.27,13.42,11805
+H2,Mobility,300,108,189,3,36.0,0.57,-4.69,20.37,19901
+H1,Piece Count,300,60,235,5,20.0,0.26,-13.94,9.09,16294
